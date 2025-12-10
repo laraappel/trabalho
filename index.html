@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista de Doces</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <input type="text" id="produto" placeholder="Digite seu produto">
+        <button id="btnSalvar">Salvar</button>
+    </div>
+
+        <div id="lista"></div>
+        <table id="lista" style="display: none;">
+            <tr>
+                <th>produto:</th>
+            </tr>
+    <div class="excluirProduto">
+        <button id="excluirProduto">modificar</button>
+    </div>
+    <div class="editarProduto">
+    <button id="editarProduto">excluir</button>
+    </div>
+    <tbody id="corpo-tabela"></tbody>
+        </table>
+        <body onload="atualizar()">
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
